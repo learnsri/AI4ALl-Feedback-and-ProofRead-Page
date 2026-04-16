@@ -8,7 +8,7 @@
                     </p>
 
                     <div class="footer-brand-partner">
-                        <span class="footer-brand-label">In partnership with</span>
+                        <span class="footer-brand-label">AN INITIATIVE OF</span>
                         <img
                             src="assets/images/learn.png"
                             alt="LEARN Logo"
@@ -19,10 +19,10 @@
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="about.php">About Us</a></li>
-                        <li><a href="programs.php">Programs</a></li>
-                        <li><a href="courses.php">Courses</a></li>
-                        <li><a href="contact.php">Contact</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
