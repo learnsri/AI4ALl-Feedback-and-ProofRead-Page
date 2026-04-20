@@ -5,8 +5,8 @@
         {
             image: 'assets/images/slides/5.jpg',
             title: {
-                en: 'AI Achievers of 2025: Certificate Ceremony Highlights - Art Theater, UoP',
-                si: 'AI Achievers 2025: සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා - කලා රඟහල, UoP',
+                en: 'AI Achievers of 2025: Symbolic Beginnings and Special Occasions - Art Theater, UoP',
+                si: 'AI Achievers 2025: සංකේතාත්මක ආරම්භය සහ විශේෂ අවස්ථා - කලා රඟහල, UoP',
                 ta: 'AI Achievers 2025: சான்றிதழ் வழங்கும் விழா சிறப்புகள் - கலை அரங்கம், UoP'
             },
             subtitle: {
@@ -18,8 +18,8 @@
         {
             image: 'assets/images/slides/6.jpg',
             title: {
-                en: 'AI Achievers of 2025: Certificate Ceremony Highlights - Art Theater, UoP',
-                si: 'AI Achievers 2025: සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා - කලා රඟහල, UoP',
+                en: 'AI Achievers of 2025: Highlights of the First Certificate Awarding Ceremony - Art Theater, UoP',
+                si: 'AI Achievers 2025: පළමු සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා - කලා රඟහල, UoP',
                 ta: 'AI Achievers 2025: சான்றிதழ் வழங்கும் விழா சிறப்புகள் - கலை அரங்கம், UoP'
             },
             subtitle: {
@@ -31,8 +31,8 @@
         {
             image: 'assets/images/slides/7.jpg',
             title: {
-                en: 'Reception & Early Highlights',
-                si: 'පිළිගැනීම සහ ආරම්භක විශේෂ අවස්ථා',
+                en: 'Special Moments from the First Certificate Awarding Ceremony',
+                si: 'පළමු සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා',
                 ta: 'வரவேற்பும் ஆரம்ப சிறப்புகளும்'
             },
             subtitle: {
@@ -44,7 +44,7 @@
         {
             image: 'assets/images/slides/1.jpg',
             title: {
-                en: 'Certificate Awarding ceremony 1',
+                en: '1st Certificate Awarding Ceremony',
                 si: 'සහතික ප්‍රදානෝත්සවය 1',
                 ta: 'சான்றிதழ் வழங்கும் விழா 1'
             },
@@ -57,8 +57,8 @@
         {
             image: 'assets/images/slides/2.jpg',
             title: {
-                en: 'AI4All - AI Fundamental Program @ ICARC 2026, Sabaragamuwa University',
-                si: 'AI4All - AI මූලික වැඩසටහන @ ICARC 2026, සබරගමුව විශ්වවිද්‍යාලය',
+                en: 'AI4All - AI4All – Workshop at Sabaragamuwa University',
+                si: 'AI4All - AI4All - වැඩමුළුව, සබරගමුව විශ්වවිද්‍යාලය',
                 ta: 'AI4All - AI அடிப்படை திட்டம் @ ICARC 2026, சப்ரகமுவ பல்கலைக்கழகம்'
             },
             subtitle: {
@@ -70,9 +70,9 @@
         {
             image: 'assets/images/slides/3.jpg',
             title: {
-                en: 'AI for All - Symbolic Launch',
-                si: 'AI for All - සංකේතාත්මක ආරම්භය',
-                ta: 'AI for All - குறியீட்டு தொடக்கம்'
+                en: 'AI4All - Symbolic Launch',
+                si: 'AI4All - සංකේතාත්මක ආරම්භය',
+                ta: 'AI4All - குறியீட்டு தொடக்கம்'
             },
             subtitle: {
                 en: '2025',
@@ -84,7 +84,7 @@
             image: 'assets/images/slides/4.jpg',
             title: {
                 en: 'Certificate awarding ceremony 2',
-                si: 'සහතික ප්‍රදානෝත්සවය 2',
+                si: 'දෙවෙනි සහතික ප්‍රදානෝත්සවය',
                 ta: 'சான்றிதழ் வழங்கும் விழா 2'
             },
             subtitle: {
