@@ -7,7 +7,7 @@
             title: {
                 en: 'AI Achievers of 2025: Symbolic Beginnings and Special Occasions - Art Theater, UoP',
                 si: 'AI Achievers 2025: සංකේතාත්මක ආරම්භය සහ විශේෂ අවස්ථා - කලා රඟහල, UoP',
-                ta: 'AI Achievers 2025: சான்றிதழ் வழங்கும் விழா சிறப்புகள் - கலை அரங்கம், UoP'
+                ta: '2025 ஆம் ஆண்டின் AI சாதனையாளர்கள்: அடையாளப்பூர்வ தொடக்க மற்றும் சிறப்பு நிகழ்வுகள், பேராதனைப் பல்கலைக்கழக கலை அரங்கு'
             },
             subtitle: {
                 en: '2025',
@@ -20,7 +20,7 @@
             title: {
                 en: 'AI Achievers of 2025: Highlights of the First Certificate Awarding Ceremony - Art Theater, UoP',
                 si: 'AI Achievers 2025: පළමු සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා - කලා රඟහල, UoP',
-                ta: 'AI Achievers 2025: சான்றிதழ் வழங்கும் விழா சிறப்புகள் - கலை அரங்கம், UoP'
+                ta: '2025 ஆம் ஆண்டின் AI சாதனையாளர்கள்: முதலாவது சான்றிதழ் வழங்கும் விழாவின் முக்கிய நிகழ்வுகள் '
             },
             subtitle: {
                 en: '2025',
@@ -33,7 +33,7 @@
             title: {
                 en: 'Special Moments from the First Certificate Awarding Ceremony',
                 si: 'පළමු සහතික ප්‍රදානෝත්සවයේ විශේෂ අවස්ථා',
-                ta: 'வரவேற்பும் ஆரம்ப சிறப்புகளும்'
+                ta: 'முதலாவது சான்றிதழ் வழங்கும் விழாவின் சிறப்புத் தருணங்கள்'
             },
             subtitle: {
                 en: '2025',
@@ -46,7 +46,7 @@
             title: {
                 en: '1st Certificate Awarding Ceremony',
                 si: 'සහතික ප්‍රදානෝත්සවය 1',
-                ta: 'சான்றிதழ் வழங்கும் விழா 1'
+                ta: 'முதலாவது சான்றிதழ் வழங்கும் விழா '
             },
             subtitle: {
                 en: '2025',
@@ -72,7 +72,7 @@
             title: {
                 en: 'AI4All - Symbolic Launch',
                 si: 'AI4All - සංකේතාත්මක ආරම්භය',
-                ta: 'AI4All - குறியீட்டு தொடக்கம்'
+                ta: 'AI4All - அடையாளப்பூர்வ அறிமுகம்'
             },
             subtitle: {
                 en: '2025',
@@ -85,7 +85,7 @@
             title: {
                 en: 'Certificate awarding ceremony 2',
                 si: 'දෙවෙනි සහතික ප්‍රදානෝත්සවය',
-                ta: 'சான்றிதழ் வழங்கும் விழா 2'
+                ta: 'இரண்டாவது  சான்றிதழ் வழங்கும் விழா'
             },
             subtitle: {
                 en: '2025',
