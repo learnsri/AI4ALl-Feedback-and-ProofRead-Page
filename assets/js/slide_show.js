@@ -45,7 +45,7 @@
             image: 'assets/images/slides/1.jpg',
             title: {
                 en: '1st Certificate Awarding Ceremony',
-                si: 'සහතික ප්‍රදානෝත්සවය 1',
+                si: 'සම්මාන ප්‍රදානෝත්සවය 1',
                 ta: 'முதலாவது சான்றிதழ் வழங்கும் விழா '
             },
             subtitle: {
@@ -84,7 +84,7 @@
             image: 'assets/images/slides/4.jpg',
             title: {
                 en: 'Certificate awarding ceremony 2',
-                si: 'දෙවෙනි සහතික ප්‍රදානෝත්සවය',
+                si: 'සම්මාන ප්‍රදානෝත්සවය 2',
                 ta: 'இரண்டாவது  சான்றிதழ் வழங்கும் விழா'
             },
             subtitle: {
